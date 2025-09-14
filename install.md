@@ -1,4 +1,4 @@
-# HIDPi Installation Guide
+# Installation Guide
 
 This guide will help you set up HIDPi on your Raspberry Pi 4/5 and turn it into a physical USB keyboard.
 
@@ -13,7 +13,7 @@ This guide will help you set up HIDPi on your Raspberry Pi 4/5 and turn it into 
 
 ---
 
-### copy these commands to your raspberry console
+## Copy Commands Below to Your RaspBerry Console
 
 ```bash
 sudo apt update
