@@ -15,3 +15,11 @@ This guide will help you set up HIDPi on your Raspberry Pi 4/5.
 ```bash
 sudo apt update
 sudo apt upgrade -y
+
+
+sudo apt install libusb-1.0-0-dev libudev-dev -y
+
+
+sudo python3 HIDPi_Setup.py
+
+
