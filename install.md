@@ -13,7 +13,7 @@ This guide will help you set up HIDPi on your Raspberry Pi 4/5 and turn it into 
 
 ---
 
-## ## copy these commands to your raspberry console
+### copy these commands to your raspberry console
 
 ```bash
 sudo apt update
