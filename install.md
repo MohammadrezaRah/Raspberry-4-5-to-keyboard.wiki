@@ -19,6 +19,6 @@ This guide will help you set up HIDPi on your Raspberry Pi 4/5 and turn it into 
 sudo apt update
 sudo apt upgrade -y
 sudo apt install libusb-1.0-0-dev libudev-dev -y
-curl https://raw.githubusercontent.com/MohammadrezaRah/simulate-raspberry-4-5--to-keyboar/refs/heads/Experimental/HIDPi_Setup.py
+curl https://raw.githubusercontent.com/MohammadrezaRah/simulate-raspberry-4-5--to-keyboar/refs/heads/Experimental/HIDPi_Setup.py -o HIDPi_Setup.py
 sudo python3 HIDPi_Setup.py
 
