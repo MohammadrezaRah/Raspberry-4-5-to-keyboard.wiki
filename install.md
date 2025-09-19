@@ -1,6 +1,6 @@
 # HIDPi Installation Guide
 
-This guide will help you set up **HIDPi** on your Raspberry Pi 4 or 5 and turn it into a physical USB keyboard.
+This guide will help you set up **HIDPi** on your Raspberry Pi 4 or 5 and turn it into a physical USB Mouse & keyboard.
 
 ---
 
