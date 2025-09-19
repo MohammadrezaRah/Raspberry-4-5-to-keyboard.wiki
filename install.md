@@ -38,15 +38,13 @@ sudo python3 HIDPi_Setup.py
 
 > After running, a reboot required. HIDPi will automatically start after boot.
 
----
-
 ### 5. To Install Library for Python Globally
 
 - [Library Installation for Python](https://github.com/MohammadrezaRah/Raspberry-4-5-to-keyboard/wiki/Library)  
 
 ---
 
-## Uninstall HIDPi
+# Uninstall HIDPi
 ```bash
 sudo python3 HIDPi_Setup.py uninstall
 ```
