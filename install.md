@@ -7,7 +7,7 @@ This guide will help you set up **HIDPi** on your Raspberry Pi 4 or 5 and turn i
 ## Requirements
 
 - Raspberry Pi 4 or 5  
-- Raspberry Pi OS Lite  
+- Raspberry Pi OS
 - Internet connection  
 - USB-C cable to connect Pi to target computer  
 
