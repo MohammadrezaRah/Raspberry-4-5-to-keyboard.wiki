@@ -6,8 +6,7 @@ This guide will help you set up **HIDPi** on your Raspberry Pi 4 or 5 and turn i
 
 ## Requirements
 
-- Raspberry Pi 4 or 5  
-- Raspberry Pi OS
+- Raspberry Pi which support Raspberry Pi OS(lite or normal - 32 or 64-bit) (I didn't test it on Legacy OS!)
 - Internet connection  
 - USB-C cable to connect Pi to target computer  
 
