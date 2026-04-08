@@ -14,7 +14,7 @@ This guide will help you set up **HIDPi** on your Raspberry Pi 4 or 5 and turn i
 
 ## Installation Steps
 
-### 1. Update your system
+### 1. Update your system (Optional)
 ```bash
 sudo apt update
 ```
